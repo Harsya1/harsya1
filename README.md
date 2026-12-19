@@ -1,6 +1,6 @@
 # Hi there👋, I'm Harsya Mahardika Pratama!
 
-**T-Shaped Software Engineer | AI & Computer Vision Enthusiast | Mobile Developer | Web Developer**
+**T-Shaped Software Engineer | AI & Machine Learning Enthusiast | Mobile Developer | Web Developer**
 
 I am an Informatics Engineering student passionate about bridging the gap between complex Artificial Intelligence models and intuitive Mobile Applications. I enjoy solving real-world mathematical and engineering problems, moving beyond conventional CRUD applications.
 
